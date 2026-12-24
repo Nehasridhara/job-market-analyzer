@@ -13,7 +13,7 @@ nltk
 gensim
 transformers
 torch
-scikit-learn
+scikit-learn==1.8.0
 xgboost
 networkx
 streamlit

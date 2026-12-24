@@ -13,7 +13,7 @@ This isn't a single notebook — it's a complete pipeline covering every stage o
 
 - **Multi-source data collection** — live job postings via JSearch API, government jobs via USAJobs API, and a Kaggle salary benchmark dataset, all integrated into one unified dataset of 2,249 jobs
 - **NLP-based skill extraction** — dictionary-based named entity recognition identifies 60+ technical skills across job descriptions
-- **Three trained ML models** — salary prediction (regression), job role classification (66% (5-fold CV, 286 real descriptions, titles removed)), and skill demand trend analysis covering 2020-2026
+- **Three trained ML models** — salary prediction (regression), job role classification (66% 5-fold CV accuracy on 286 real descriptions, titles removed), and skill demand trend analysis covering 2020-2026
 - **Interactive Streamlit dashboard** — 7 pages including EDA, skill co-occurrence networks, live salary prediction, live job classification, trend charts, and a natural-language query interface powered by Google Gemini
 
 The meta-angle: this project uses data science to study the data science job market itself — analyzing what skills are actually in demand, how much they pay, and how that's changing over time.
@@ -43,7 +43,7 @@ Text cleaning, dictionary-based NER across 60+ skills, co-occurrence mapping, LD
 | Model | Method | Result |
 |---|---|---|
 | Salary prediction | Random Forest regression | R² = 0.289, RMSE = $47,290 |
-| Job role classifier | Logistic Regression + TF-IDF | 97% accuracy, CV = 90.9% |
+| Job role classifier | Logistic Regression + TF-IDF | 66% accuracy (5-fold CV, 30% baseline) |
 | Skill trend analysis | Time-series aggregation | PyTorch +135%, SQL -35% (2020-2026) |
 
 **Step 4 — Dashboard and deployment**
