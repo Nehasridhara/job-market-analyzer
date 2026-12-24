@@ -20,7 +20,7 @@ st.title("🏷️ Job Role Classifier")
 st.markdown(
     "Paste a job description below and the model will predict "
     "which of 5 data science roles it belongs to. "
-    "This XGBoost model achieved **97% accuracy** on test data."
+    "This Logistic Regression model scored **66% accuracy** in 5-fold cross-validation."
 )
 
 model, tfidf, le = load_classifier()
